@@ -1245,7 +1245,7 @@ const allArticles: Article[] = [
     subtitle: "Before deciding whom these people remind you of, consider what they might reveal about you.",
     excerpt:
       "Some bullies never raise a hand. They use words, influence, and even religion, at family gatherings, in meetings, and in church. Meet five of them, and then take an honest look in the mirror.",
-    categorySlug: "marriage-relationships",
+    categorySlug: "faith-inspiration",
     authorSlug: "aderonke-olajide",
     publishedAt: "2026-11-26",
     readingTimeMinutes: 4,
