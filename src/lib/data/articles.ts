@@ -1210,7 +1210,7 @@ const allArticles: Article[] = [
     subtitle: "A grateful heart does not deny hardship. It finds meaning within it.",
     excerpt:
       "Mabel set out to weed her garden and uprooted her seedlings instead. Then the sun broke through, and a bud she thought was dead began to open. A short reflection on finding blessing in every disappointment.",
-    categorySlug: "health-wellness",
+    categorySlug: "faith-inspiration",
     authorSlug: "bunmi-oyetunji",
     publishedAt: "2026-11-26",
     readingTimeMinutes: 2,
