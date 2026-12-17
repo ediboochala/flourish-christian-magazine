@@ -1191,3 +1191,20 @@ select:focus-visible,
     display: none;
   }
 }
+
+/* Maintenance pop-up (components/layout/MaintenanceNotice.tsx): fades in,
+   card rises gently. Skipped for readers who prefer reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .maintenance-backdrop {
+    animation: maintenance-fade 0.3s ease-out both;
+  }
+  .maintenance-card {
+    animation: maintenance-rise 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
+@keyframes maintenance-fade {
+  from { opacity: 0; }
+}
+@keyframes maintenance-rise {
+  from { opacity: 0; transform: translateY(18px) scale(0.97); }
+}
