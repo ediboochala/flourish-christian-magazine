@@ -37,7 +37,7 @@ export default function MaintenanceNotice() {
     }, notice.firstShowAfterSeconds * 1000);
     const tick = window.setInterval(() => {
       if (due()) setOpen(true);
-    }, 30 * 1000);
+    }, 5 * 1000);
     return () => {
       window.clearTimeout(first);
       window.clearInterval(tick);

@@ -16,5 +16,5 @@ export const maintenanceNotice = {
   /** Delay before the first appearance on a visit. */
   firstShowAfterSeconds: 4,
   /** How long it stays closed before popping up again. */
-  repeatEveryMinutes: 5,
+  repeatEveryMinutes: 1,
 };
