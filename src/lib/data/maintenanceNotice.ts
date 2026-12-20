@@ -9,7 +9,7 @@
  * visitor's browser).
  */
 export const maintenanceNotice = {
-  enabled: true,
+  enabled: false,
   title: "Maintenance Notice",
   message:
     "Maintenance is required on this website in the next few days. Please update its features to keep the website running smoothly.",
