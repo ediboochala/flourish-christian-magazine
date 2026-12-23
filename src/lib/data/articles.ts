@@ -1942,8 +1942,14 @@ export function getNewestBatch(): Article[] {
   return newestBatchOf(articles);
 }
 
+/** Slug of the article the editors have chosen to keep as the homepage
+ *  "Editor's Feature" (chosen 2026-12-23). Set to null to go back to the
+ *  automatic rotation below. */
+const PINNED_FEATURE_SLUG: string | null = "woman-educate-yourself";
+
 /**
- * The article shown as the homepage "Editor's Feature". Rotates through
+ * The article shown as the homepage "Editor's Feature" (unless one is
+ * pinned with `PINNED_FEATURE_SLUG`). Rotates through
  * every article outside the newest batch (which already leads "Latest
  * Stories" right below it), switching every `FEATURED_ROTATION_SECONDS`
  * seconds. Derived purely from the current time (no stored state), so
@@ -1951,6 +1957,8 @@ export function getNewestBatch(): Article[] {
  * same window.
  */
 export function getFeaturedArticle(): Article {
+  const pinned = PINNED_FEATURE_SLUG && articles.find((a) => a.slug === PINNED_FEATURE_SLUG);
+  if (pinned) return pinned;
   const batch = new Set(getNewestBatch());
   const pool = getLatestArticles().filter((a) => !batch.has(a));
   const newest = newestOf(articles) ?? articles[0];
